@@ -1,100 +1,41 @@
-<div align="center">
-
 # Conchi Alonso García
 
-### Especialista en Operaciones Digitales · IA aplicada · Socia Fundadora de Alonso & Espinosa
+**Operaciones digitales · Asistencia virtual · IA aplicada**
 
-[![Portafolio Web](https://img.shields.io/badge/🌐_Portafolio_Web-Ver_ahora-e63946?style=for-the-badge)](https://alauriela.github.io/alauriela/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conchi_Alonso_García-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/conchi-alonso-garcia/)
-[![Empresa](https://img.shields.io/badge/🏢_Empresa-alonsoespinosa.com-1d3557?style=for-the-badge)](https://www.alonsoespinosa.com/)
-[![Email](https://img.shields.io/badge/Email-Contactar-457b9d?style=for-the-badge&logo=gmail)](mailto:conchialonsogarcia5@gmail.com)
+[Portafolio profesional](https://alauriela.github.io/alauriela/) · [CV actualizado](https://alauriela.github.io/alauriela/cv.html) · [LinkedIn](https://www.linkedin.com/in/conchi-alonso-garcia/) · [Contacto](mailto:conchialonsogarcia5@gmail.com)
 
----
+Más de 20 años de experiencia en gestión operativa, coordinación de equipos y atención al cliente. Combino esa trayectoria con formación en asistencia virtual, automatización, IA aplicada, comercio electrónico, soporte TI y ciberseguridad. Busco oportunidades de empleo remoto y colaboraciones profesionales.
 
-*Ayudo a empresas con alta carga operativa a ordenar procesos, reducir fricciones y aplicar soluciones digitales prácticas. Primero proceso. Tecnología solo si aporta.*
+## Áreas de trabajo
 
-</div>
+- Organización de procesos, documentación, coordinación y atención al cliente.
+- Herramientas de productividad: Google Workspace, Notion y Trello.
+- Automatización e IA: Make, Zapier, ChatGPT, diseño de flujos y documentación.
+- Comunicación y comercio digital: Shopify, Canva, ElevenLabs.
+- Seguridad y datos: fundamentos de redes, riesgos, Linux, SQL y Python.
 
----
+## Proyectos
 
-## 🎯 Sobre mí
+| Proyecto | Naturaleza |
+| --- | --- |
+| [Asistentes Virtuales en Acción (AVEA)](https://asistentesvirtualesenaccion.com/) | Comunidad real: moderación, recursos y contenidos. |
+| [Alonso & Espinosa](https://www.alonsoespinosa.com/) | Proyecto de consultoría operativa e IA aplicada compartido con Esperanza Espinosa. |
+| M.A.G.I.A. y priorización comercial | Casos prácticos de diagnóstico, organización y seguimiento. |
+| EcoLuz Doméstica | Demostración de comunicación audiovisual con IA. |
+| Bath EcoShop | Práctica formativa de e-commerce. |
+| MWC Barcelona 2026 | Simulación de planificación de un evento profesional. |
 
-Soy una profesional de operaciones digitales con más de 20 años de experiencia en gestión, organización de equipos, atención al cliente y procesos administrativos.
+Los casos prácticos y demostraciones no se presentan como trabajos de clientes.
 
-Actualmente combino mi experiencia operativa con inteligencia artificial, automatización, gestión documental, herramientas digitales y soporte estratégico para pymes.
+## Formación
 
-También soy **Socia Fundadora de [Alonso & Espinosa](https://www.alonsoespinosa.com/)**, consultoría operativa donde ayudamos a empresas a recuperar orden, claridad y control en su día a día.
+- Consultora de IA (120 h), IQS Executive · 2026.
+- Certificado profesional de Ciberseguridad, Google / Coursera · octubre 2026.
+- Asistente Virtual Pro, Mamis Digitales · 2025.
+- Marketing Digital y Comercio Electrónico, Google / Coursera · octubre 2025.
+- Soporte de TI Profesional, Google / Coursera · 2022.
+- Asistencia virtual con IA, IQS Executive.
 
----
+[Acreditaciones publicadas](./docs/certificados/) · [Portafolio](https://alauriela.github.io/alauriela/)
 
-## 🧭 Áreas de trabajo
-
-| Operaciones & Procesos | IA aplicada & Automatización | Entorno digital & Seguridad |
-| :---: | :---: | :---: |
-| SOPs · Gestión documental | ChatGPT · Prompting · Agentes IA | Ciberseguridad · Riesgos digitales |
-| Organización de tareas | Make · Zapier · Flujos digitales | Google Workspace · Soporte TI |
-| Coordinación operativa | Shopify · E-commerce · CRM | Linux · SQL · RGPD/LOPDGDD |
-
----
-
-## 📂 Proyectos destacados
-
-### 🌿 EcoLuz Doméstica — IA aplicada a comunicación técnica
-Creación de contenido educativo y audiovisual con herramientas de IA para explicar soluciones de eficiencia energética de forma clara y accesible.
-
-### 👥 Asistentes Virtuales en Acción — Gestión, comunidad y procesos
-Coordinación y estandarización de procesos internos: manuales, guías, contenidos, criterios de moderación y organización documental.
-
-### 🛁 Bath EcoShop — Shopify & E-commerce
-Configuración completa de tienda online: catálogo, estructura comercial, experiencia de usuario y lógica de gestión digital.
-
-### 📅 Planificación MWC Barcelona 2026 — Organización de eventos
-Simulación profesional completa: propuesta de patrocinio, logística, cronogramas y planificación operativa.
-
-> 📁 Ver documentos en [`/asistente-virtual`](./asistente-virtual/)
-
----
-
-## 🎓 Credenciales profesionales
-
-| Área | Certificación | Institución | Año |
-| :--- | :--- | :--- | :--- |
-| IA aplicada | **Consultora de IA (120h)** | IQS Executive | 2026 |
-| Gestión remota | **Asistente Virtual Pro** | Mamis Digitales | 2025 |
-| Marketing digital | **Marketing Digital & E-commerce** | Google / Coursera | 2025 |
-| Seguridad digital | **Ciberseguridad (7 módulos)** | Google / Coursera | 2022–2025 |
-| Entorno técnico | **Soporte de TI Profesional** | Google / Coursera | 2022 |
-
-> 📁 Ver certificados en [`/certificados`](./certificados/)
-
----
-
-## 🏢 Alonso & Espinosa · Consultoría Operativa
-
-Junto a Esperanza Espinosa, ayudamos a pymes con alta carga operativa a recuperar orden y claridad en su día a día.
-
-**Primero proceso. Tecnología solo si aporta.**
-
-**Sectores:** Construcción · Hostelería · Sanitario · Energías Renovables
-
-🌐 [www.alonsoespinosa.com](https://www.alonsoespinosa.com/) · [LinkedIn empresa](https://www.linkedin.com/company/alonso-espinosa/)
-
----
-
-## 📬 Contacto
-
-| Canal | Datos |
-| :--- | :--- |
-| 📧 Email | conchialonsogarcia5@gmail.com |
-| 📅 Agendar llamada | [Reserva aquí tu cita](https://www.cal.eu/alonso-espinosa/primera-conversacion-exploratoria?user=alonso-espinosa&duration=15&overlayCalendar=true) |
-| 💼 LinkedIn | [conchi-alonso-garcia](https://www.linkedin.com/in/conchi-alonso-garcia/) |
-| 🌐 Empresa | [alonsoespinosa.com](https://www.alonsoespinosa.com/) |
-| 📍 Ubicación | Barcelona · Remoto (España) |
-
----
-
-<div align="center">
-
-*© 2026 Conchi Alonso García · Barcelona · Remoto*
-
-</div>
+Barcelona · Remoto · España
