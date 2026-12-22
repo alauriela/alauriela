@@ -25,7 +25,7 @@ Más de 20 años de experiencia en gestión operativa, coordinación de equipos 
 | Bath EcoShop | Práctica formativa de e-commerce. |
 | MWC Barcelona 2026 | Simulación de planificación de un evento profesional. |
 
-[Explorar las 17 fichas de proyectos y prácticas](https://alauriela.github.io/alauriela/casos.html). Los casos prácticos y demostraciones no se presentan como trabajos de clientes.
+[Explorar las 18 fichas de proyectos y prácticas](https://alauriela.github.io/alauriela/casos.html). Los casos prácticos y demostraciones no se presentan como trabajos de clientes.
 
 ## Formación
 
@@ -33,7 +33,7 @@ Más de 20 años de experiencia en gestión operativa, coordinación de equipos 
 - Certificado profesional de Ciberseguridad, Google / Coursera · octubre 2026.
 - Asistente Virtual Pro, Mamis Digitales · 2025.
 - Marketing Digital y Comercio Electrónico, Google / Coursera · octubre 2025.
-- Soporte de TI Profesional, Google / Coursera · 2022.
+- Soporte de TI Profesional, Google / Coursera · 2022. [Proyecto formativo de seguridad](https://alauriela.github.io/alauriela/casos.html#soporte-ti).
 - Asistente Virtual (120 h), IQS Executive · 2025.
 
 [Acreditaciones publicadas](./docs/certificados/) · [Portafolio](https://alauriela.github.io/alauriela/)
