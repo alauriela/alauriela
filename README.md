@@ -21,11 +21,11 @@ Más de 20 años de experiencia en gestión operativa, coordinación de equipos 
 | [Asistentes Virtuales en Acción (AVEA)](https://asistentesvirtualesenaccion.com/) | Comunidad real: moderación, recursos y contenidos. |
 | [Alonso & Espinosa](https://www.alonsoespinosa.com/) | Proyecto de consultoría operativa e IA aplicada compartido con Esperanza Espinosa. |
 | M.A.G.I.A. y priorización comercial | Casos prácticos de diagnóstico, organización y seguimiento. |
-| EcoLuz Doméstica | Demostración de comunicación audiovisual con IA. |
+| [EcoLuz Doméstica](https://alauriela.github.io/alauriela/casos.html#ecoluz) | Proyecto integral de la formación de Consultora de IA: diagnóstico, automatización, documentación y narrativa audiovisual. |
 | Bath EcoShop | Práctica formativa de e-commerce. |
 | MWC Barcelona 2026 | Simulación de planificación de un evento profesional. |
 
-[Explorar las 18 fichas de proyectos y prácticas](https://alauriela.github.io/alauriela/casos.html). Los casos prácticos y demostraciones no se presentan como trabajos de clientes.
+[Explorar las 22 fichas de proyectos y prácticas](https://alauriela.github.io/alauriela/casos.html). Los casos prácticos y demostraciones no se presentan como trabajos de clientes.
 
 ## Formación
 
