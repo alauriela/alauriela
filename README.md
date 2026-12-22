@@ -23,9 +23,9 @@ Más de 20 años de experiencia en gestión operativa, coordinación de equipos 
 | M.A.G.I.A. y priorización comercial | Casos prácticos de diagnóstico, organización y seguimiento. |
 | [EcoLuz Doméstica](https://alauriela.github.io/alauriela/casos.html#ecoluz) | Proyecto integral de la formación de Consultora de IA: diagnóstico, automatización, documentación y narrativa audiovisual. |
 | Bath EcoShop | Práctica formativa de e-commerce. |
-| MWC Barcelona 2026 | Simulación de planificación de un evento profesional. |
+| [MWC Barcelona 2026](https://alauriela.github.io/alauriela/casos.html#mwc) | Asistencia virtual: evaluación de sede, coordinación operativa y propuesta de patrocinio (simulación). |
 
-[Explorar las 22 fichas de proyectos y prácticas](https://alauriela.github.io/alauriela/casos.html). Los casos prácticos y demostraciones no se presentan como trabajos de clientes.
+[Explorar las 24 fichas de proyectos y prácticas](https://alauriela.github.io/alauriela/casos.html). Los casos prácticos y demostraciones no se presentan como trabajos de clientes.
 
 ## Formación
 
