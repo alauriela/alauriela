@@ -12,9 +12,11 @@
 | Asistente Virtual (120 h) | IQS Executive · 2025 | [Diploma](./certificado_iqs_asistente_virtual.png) |
 | Marketing Digital y Comercio Electrónico | Google / Coursera · 2025 | [Certificado profesional](./Coursera_KVY555AQQWRC.png) |
 | Soporte de TI Profesional | Google / Coursera · 2022 | [Certificado profesional](./Coursera_VGHVSJVJPJ24.png) |
-| Ciberseguridad | Google / Coursera · 2026 | [Prácticas documentadas](https://alauriela.github.io/alauriela/casos.html#ciberseguridad) |
+| Ciberseguridad | Google / Coursera · 6 de octubre de 2026 | [Certificado profesional](./Coursera_DJBXX4IE1VJR.jpg) · [Verificación oficial](https://coursera.org/verify/professional-cert/DJBXX4IE1VJR) |
 
 ## Otras acreditaciones de Google / Coursera
+
+- [Automate Cybersecurity Tasks with Python · septiembre 2026](./Coursera_SMHDCWRAWEPX.jpg)
 
 Se conservan los documentos originales publicados, identificados por su código:
 
