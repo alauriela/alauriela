@@ -1,45 +1,27 @@
-# 🎓 Mis Certificaciones y Diplomas
+# Formación y acreditaciones · Conchi Alonso García
 
-Esta sección contiene las acreditaciones oficiales que avalan mi formación técnica en IA, Ciberseguridad y Gestión Operativa.
+[Portafolio profesional](https://alauriela.github.io/alauriela/#certificaciones) · [CV](https://alauriela.github.io/alauriela/cv.html)
 
----
+## Programas profesionales
 
-### 🌟 Certificaciones Destacadas
+| Formación | Emisor y año | Documento publicado |
+| --- | --- | --- |
+| Consultora de IA (120 h) | IQS Executive · 2026 | [Diploma](./certificado_iqs_consultora_de_ia.png) |
+| Examen M.A.G.I.A. | 2026 | [Acreditación](./certificate-examen-magia-para-consultora-de-ia-69a0ced92167662eeb063c62.png) |
+| Asistente Virtual | Mamis Digitales · 2025 | [Diploma](./certificado-av-mamis-digitales.png) |
+| Asistente Virtual (120 h) | IQS Executive · 2025 | [Diploma](./certificado_iqs_asistente_virtual.png) |
+| Marketing Digital y Comercio Electrónico | Google / Coursera · 2025 | [Certificado profesional](./Coursera_KVY555AQQWRC.png) |
+| Soporte de TI Profesional | Google / Coursera · 2022 | [Certificado profesional](./Coursera_VGHVSJVJPJ24.png) |
+| Ciberseguridad | Google / Coursera · 2026 | [Prácticas documentadas](https://alauriela.github.io/alauriela/casos.html#ciberseguridad) |
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="./certificado_iqs_consultora_de_ia.png" width="350px"/><br/>
-      <b>Consultora de IA (120h)</b><br/><i>IQS Executive (2026)</i>
-    </td>
-    <td align="center">
-      <img src="./certificado-av-mamis-digitales.png" width="350px"/><br/>
-      <b>Asistente Virtual Certificada</b><br/><i>Mamis Digitales (2025)</i>
-    </td>
-  </tr>
-</table>
+## Otras acreditaciones de Google / Coursera
 
----
+Se conservan los documentos originales publicados, identificados por su código:
 
-### 🛡️ Especializaciones en Ciberseguridad (Google)
+- [Certificado BD7VEQGMNDM4](./Coursera_BD7VEQGMNDM4.png)
+- [Certificado BZD2J7G87HKM](./Coursera_BZD2J7G87HKM.png)
+- [Certificado FYA2SNC56WD5](./Coursera_FYA2SNC56WD5.png)
+- [Certificado S7NER7SYWR1H](./Coursera_S7NER7SYWR1H.png)
+- [Certificado YMWGHND6C8U8](./Coursera_YMWGHND6C8U8.png)
 
-He completado una serie de especializaciones técnicas enfocadas en la protección de activos digitales y gestión de riesgos:
-
-| Certificado | Emisor | Enlace al archivo |
-| :--- | :--- | :--- |
-| **Gestión de Riesgos** | Google / Coursera | [Coursera S7NER7SYWR1H.png](./Coursera%20S7NER7SYWR1H.png) |
-| **Seguridad de Redes** | Google / Coursera | [Coursera VGHVSJVPJ24.png](./Coursera%20VGHVSJVPJ24.png) |
-| **Fundamentos de Ciberseguridad** | Google / Coursera | [Coursera BD7VEQGMNDM4.png](./Coursera%20BD7VEQGMNDM4.png) |
-| **Detección y Respuesta** | Google / Coursera | [Coursera BZD2J7G87HKM.png](./Coursera%20BZD2J7G87HKM.png) |
-| **Activos e Identidades** | Google / Coursera | [Coursera FYA2SNC56WD5.png](./Coursera%20FYA2SNC56WD5.png) |
-| **Controles de Seguridad** | Google / Coursera | [Coursera KVY555AQQWRC.png](./Coursera%20KVY555AQQWRC.png) |
-| **Linux y SQL en Ciberseguridad** | Google / Coursera | [Coursera YMWGHND6C8U8.png](./Coursera%20YMWGHND6C8U8.png) |
-
----
-
-### 🤖 IA & Estrategia
-* **Asistente Virtual con IA:** [certificado_iqs_asistente_virtual.png](./certificado_iqs_asistente_virtual.png)
-* **Examen Magia para Consultora de IA:** [certificate-examen-magia-para-consultora-de-ia.png](./certificate-examen-magia-para-consultora-de-ia.png)
-
----
-[⬅️ Volver al inicio](../README.md)
+[Volver al portafolio](https://alauriela.github.io/alauriela/)
